@@ -199,7 +199,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .hero-index {
   margin-top: clamp(36px, 4.5vw, 54px); padding-top: 20px;
   border-top: 1px solid rgba(255, 255, 255, .16);
-  display: grid; grid-template-columns: repeat(4, 1fr);
+  display: grid; grid-template-columns: repeat(3, 1fr);
 }
 .hero-index a { display: flex; gap: 10px; align-items: baseline; padding: 6px 20px 6px 0; color: #A9C4D4; font-size: 14px; line-height: 1.6; text-decoration: none; }
 .hero-index a + a { border-left: 1px solid rgba(255, 255, 255, .14); padding-left: 20px; }
