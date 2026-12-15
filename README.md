@@ -45,8 +45,8 @@ KAIST 창업원 「KAIST OverEdge(오엣) 2기 추진 계획 및 2027년 추진 
 
 1. `index.html` — 각 `<section id="...">`의 `sec-band`(제목·리드)와 본문 카드/표를 수정합니다.
 2. `app.js` 상단 `ACTIVITIES` 배열 — 로드맵 간트의 활동/기간/설명을 고칩니다.
-3. 엑셀 그리드는 `tmp/gen_xls.py`(저장소 밖 작업 스크립트)로 생성한 HTML을 `07 일정` 섹션에 넣습니다.
-   저장소만으로 수정할 때는 `parts/xls1.html`·`parts/xls2.html`에 해당하는 `<div class="xls-card">` 블록을 직접 편집합니다.
+3. 엑셀 그리드는 `07 일정` 섹션의 `<div class="xls-card">` 블록(상반기·하반기 두 개)을 직접 편집합니다.
+   각 칸은 `<td class="x-cell">` 안의 `<div class="ev ev--sel|edu|men|biz">`(날짜·이름·설명)로 되어 있습니다.
 
 ## 로컬 확인
 
